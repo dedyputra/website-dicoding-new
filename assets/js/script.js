@@ -1,8 +1,3 @@
-// ============================================
-// Kuliner Arek Sidoarjo — script.js
-// Letakkan file ini di: assets/js/script.js
-// ============================================
-
 // Hamburger menu toggle
 const menuToggle = document.getElementById('menuToggle');
 const navMenu = document.getElementById('navMenu');
